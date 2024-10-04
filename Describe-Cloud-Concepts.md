@@ -14,7 +14,7 @@
 - Responsibilities can change depending upon the situation: cloud SQL means your are responsible for the databases themselves, but the provider is responsible for the maintenance of the underlying SQL Server instances, hardware, patching etc, but if you use SQL installed on a VM, they you are responsible for the patching, updates, how the physical files are stored on the VM disks etc
 - On-premise datacentres mean you are responsible for everything (on-premise doesn't always mean physical on-premise: You can rent dedicated space in a datacentre provider but that does not mean it is a cloud solution). Cloud computing can remove a number of responsibilities from users which means they can focus on the things that make a business rather than the day to day maintenance. However, the exact nature of cloud services can mutate the shared responsibilities one way or another:
   - Iaas means the consumer has most responsibility for the consumer since you are creating your own infrastructure within the cloud provider which will need maintenance (albeit underlying systems are still maintained by the provider as is physical security, power, connectivity). Think of a corporate network being hosted in a cloud provider along with the disk storage and all the rest that goes along with a normal corporate network, as well as possibly some software offerings, VMs etc.
-  - SaaS involves the least consumer responsibility since you are mostly just deploying code to services that already exist as a commodity, such as Function Apps or Web Apps etc.
+  - SaaS involves the least consumer responsibility since you are mostly just deploying code to or consuming services that already exist as a commodity, such as Function Apps or Web Apps etc.
   - PaaS is a middle ground with responsibility more evenly shared between provider and consumer
 - Consumers will *always* be responsible for:
   - The information and data stored in the cloud
@@ -24,8 +24,11 @@
   - The physical datacentre
   - The physical network
   - The physical hosts
-- The chose service model will determine responsiblitiy for things like:
+- The chose service model will determine responsibility for things like:
   - Operating systems
   - Network controls
   - Applications
   - Identity and infrastructure
+
+
+### 
