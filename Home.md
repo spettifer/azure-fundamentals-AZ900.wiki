@@ -2,10 +2,7 @@ These are my revision notes for the Microsoft [AZ900 Azure Fundamentals course](
 
 
 ## Describe Cloud Concepts
-* ### Describe Cloud Computing
-
 
 ## Describe Azure Architecture and Services
-
 
 ## Describe Azure Management and Governance
