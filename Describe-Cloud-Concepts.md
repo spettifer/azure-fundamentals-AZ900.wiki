@@ -31,4 +31,34 @@
   - Identity and infrastructure
 
 
-### 
+### Define Cloud Models
+Cloud models define the deployment type of cloud resources. The three main models are private, public and hybrid.
+
+#### Private cloud
+Essentially an evolution of the corporate datacentre. It's a cloud delivering services over the internet that is used by one single entity. This provides much greater control for the company and the IT teams. But it comes at greater cost and fewer of the benefits of public cloud deployments. Our current datacentre solution could be thought of as a kind of private cloud since it is not physically in our offices, but you can host a private cloud in a on-premise datacentre too.
+- You have complete control over resources and security
+- Data is not co-located with other organisations' data
+- Incurs a large capital cost for startup and maintenance
+- You are responsible for all hardware maintenance and updates
+
+#### Public cloud
+This is built, controlled and maintained by a third-party cloud provider. Anyone who wants to purchase cloud services can access can use resources, but this does not mean that anyone can access your cloud resources. The general availability is the key difference between public and private clouds.
+- No capital expenditure required for scaling up
+- Apps can be quickly provisioned and deprovisioned
+- Pay for what you use
+- But you don't have complete control over resources and security
+
+#### Hybrid cloud
+A computing environment that uses a combination of public and private clouds in an inter-connected environment.An example might be a private cloud that can surge for increased, temporary demand by deploying public cloud resources. This also allows you to choose where you deploy a service: The private cloud offers an extra security layer over the public cloud.
+- Provides most flexibility
+- Freedom to decide where an application runs
+- You can still control security, compliance of legal requirements
+
+#### Multi cloud
+An increasingly likely scenario where a consumer engages multiple public cloud providers. You may be migrating from one to another or pick and choose services from each that best suit your needs. However you must then manage resources and security in all the cloud environments you use
+
+#### Azure Arc
+A set of technologies that help you manage a cloud environment, either public solely on Azure, private cloud in a datacentre,  hybrid or even multi-cloud.
+
+#### Azure VMware Solution
+Allows you to run your VMware workloads in Azure with seamless integration and scalability. USeful if you are already invested in VMware in a private cloud environment but want to expand into Azure.
