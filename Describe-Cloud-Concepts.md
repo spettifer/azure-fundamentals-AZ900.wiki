@@ -62,3 +62,17 @@ A set of technologies that help you manage a cloud environment, either public so
 
 #### Azure VMware Solution
 Allows you to run your VMware workloads in Azure with seamless integration and scalability. USeful if you are already invested in VMware in a private cloud environment but want to expand into Azure.
+
+
+## Describe the consumption-based model
+- IT infrastructure expenditure traditionally falls into CapEx (one-time up-front costs to  or secure tangible resources) or OpEx (on-going costs of running, a service or using a product over time). 
+- Cloud computing falls under OpEx thanks to the consumption-based model. You don't pay for the hardware or datacentre space or anything else associated with the physical equipment: You pay to use it, or effectively rent, the resource. But you only pay for what you use.
+Benefits include:
+  - No upfront costs
+  - No need to CapEx expensive resources which you might not use to their fullest extent, or possibly even under-specify leading to costly and time-consuming expansions of physical hardware/datacentre space
+  - Ability to pay more for resources if and when they are needed
+  - Ability to stop paying for resources that are no longer needed
+- Traditional datacentres are easy to over- or under- spec. Both can be costly mistakes
+
+### Compare cloud pricing models
+Cloud computing allows you to rent compute and storage when you actually need them and to then hand back and stop paying for those resources when you don't, without the need to worry about physical space or hardware. You are billed only for what you use, but bitter experience shows that you must be careful to keep an eye on costs as it is very easy to spend more than you might think you will.
